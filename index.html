@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rakshith Gowda B T</title>
+<meta name="description" content="Chemical engineer building hardware at Urban Company. Previously specialty chemicals at Covvalent. IIT Kharagpur.">
+<meta property="og:title" content="Rakshith Gowda B T">
+<meta property="og:description" content="Chemical engineer building hardware. From hydrogen bonds to air conditioners.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#EDF3F2;--ink:#10302F;--soft:#456260;--green:#1C6E63;--pale:#C9DEDA;--mark:#F2B632}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--paper);color:var(--ink);font:400 1.0625rem/1.55 "Schibsted Grotesk",system-ui,sans-serif}
+.wrap{max-width:68rem;margin:0 auto;padding:0 1.25rem}
+a{color:var(--green);text-underline-offset:.2em}
+:focus-visible{outline:3px solid var(--mark);outline-offset:3px}
+header.wrap{padding-top:2.5rem;padding-bottom:2rem}
+h1{font-size:clamp(2.6rem,9vw,5.5rem);line-height:.98;letter-spacing:-.035em;font-weight:700}
+.lead{font-size:clamp(1.2rem,2.6vw,1.5rem);line-height:1.4;max-width:34em;margin-top:1.25rem}
+
+.scope{background:var(--green);color:#fff}
+.scope .wrap{display:grid;padding-top:1.5rem;padding-bottom:1.75rem;gap:1.25rem}
+.view svg{display:block;width:100%;height:auto;max-height:22rem}
+.panel h2{font-size:1.6rem;line-height:1.15;letter-spacing:-.02em}
+.panel p{margin-top:.5rem;max-width:36em}
+.panel{min-height:11.5rem}
+.ruler{display:grid;grid-template-columns:repeat(5,1fr);border-top:2px solid #fff}
+.ruler button{font:500 1rem/1 inherit;font-family:inherit;color:#fff;background:none;border:0;padding:1.4rem 0 .7rem;min-height:3.25rem;cursor:pointer;position:relative;border-radius:0}
+.ruler button::before{content:"";position:absolute;top:0;left:50%;width:2px;height:.8rem;background:#fff}
+.ruler button[aria-selected=true]{font-weight:700}
+.ruler button[aria-selected=true]::before{width:12px;height:1.05rem;margin-left:-5px;background:var(--mark)}
+
+section{padding:3rem 0 0}
+section>h2,.two h2{font-size:1.75rem;line-height:1.15;letter-spacing:-.02em;margin-bottom:1.25rem}
+.job{padding:1.25rem 0;border-top:2px solid var(--ink)}
+.job h3{font-size:1.25rem;line-height:1.25}
+.when{color:var(--soft)}
+.job ul{padding-left:1.1rem;margin-top:.75rem;max-width:40em}
+.job li+li{margin-top:.35rem}
+.list{list-style:none;padding:0}
+.list li{padding:.85rem 0;border-top:1px solid #A9C4BF}
+.list strong{display:block;font-weight:700}
+.list span{color:var(--soft)}
+.two{display:grid;gap:3rem}
+footer{margin-top:3.5rem;background:var(--pale);padding:2.25rem 0 2.75rem}
+footer p{font-size:1.4rem;line-height:1.35}
+
+@media(min-width:48rem){
+ header.wrap{padding-top:4.5rem;padding-bottom:3rem}
+ .scope .wrap{grid-template-columns:1.15fr 1fr;column-gap:3rem;align-items:center;padding-top:2.25rem}
+ .ruler{grid-column:1/-1}
+ .panel{min-height:0}
+ .job{display:grid;grid-template-columns:18rem 1fr;gap:2rem}
+ .job ul{margin-top:0}
+ .two{grid-template-columns:1.4fr 1fr;gap:4rem}
+}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <h1>Rakshith Gowda&nbsp;B&nbsp;T</h1>
+  <p class="lead">I’m a chemical engineer. My work has ranged from simulating water molecules to building air conditioners at Urban Company.</p>
+</header>
+
+<div class="scope">
+  <div class="wrap">
+    <div class="view" id="view" aria-hidden="true"></div>
+    <div class="panel" id="panel" role="tabpanel" aria-live="polite">
+      <h2 id="ptitle">Air conditioners</h2>
+      <p id="ptext">Product development for Native by Urban Company, from tooling and first part analysis to performance in the field.</p>
+    </div>
+    <div class="ruler" id="ruler" role="tablist" aria-label="My work by size"></div>
+  </div>
+</div>
+
+<main class="wrap">
+  <section>
+    <h2>Work</h2>
+    <article class="job">
+      <div>
+        <h3>Product Development Manager, Hardware</h3>
+        <p>Urban Company</p>
+        <p class="when">June 2026 to present, Gurugram</p>
+      </div>
+      <ul>
+        <li>Develop new air conditioning hardware for the Native range.</li>
+        <li>Work across CAD, tooling, first part analysis and procurement.</li>
+        <li>Investigate the root causes of technical failures and track how units perform in the field.</li>
+      </ul>
+    </article>
+    <article class="job">
+      <div>
+        <h3>Associate Research Scientist</h3>
+        <p>Covvalent</p>
+        <p class="when">August 2024 to May 2026, Hyderabad</p>
+      </div>
+      <ul>
+        <li>Worked on raw material costing for more than 150 specialty chemical products.</li>
+        <li>Developed lab-scale flow chemistry for Balz-Schiemann reactions.</li>
+      </ul>
+    </article>
+  </section>
+
+  <section class="two">
+    <div>
+      <h2>Research</h2>
+      <ul class="list">
+        <li><strong>IIT Kanpur</strong>Research internship <span>2024</span></li>
+        <li><strong>IIT Kharagpur</strong>Master’s thesis on the rheology of polymer-grafted nanoparticles <span>2023 to 2024</span></li>
+        <li><strong>Western University, Canada</strong>Mitacs Globalink intern: protein interactions in nano-confined droplets, and supercooled droplets <span>2023</span></li>
+        <li><strong>Université Laval, Canada</strong>Flow through patterned superhydrophobic channels, using OpenFOAM <span>2023</span></li>
+        <li><strong>IISc Bengaluru</strong>Hydrogen bond networks in water and at the graphene interface <span>2022</span></li>
+        <li><strong>IIT Kharagpur</strong>Residence time distribution in paper-based microfluidics <span>2021 to 2022</span></li>
+        <li><strong>IIT Kanpur</strong>Electrowetting on smooth and patterned surfaces, using COMSOL <span>2021</span></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Education</h2>
+      <ul class="list">
+        <li><strong>IIT Kharagpur</strong>BTech and MTech, Chemical Engineering</li>
+      </ul>
+      <h2 style="margin-top:2.5rem">Student leadership</h2>
+      <ul class="list">
+        <li><strong>Departmental Undergraduate Representative</strong>IIT Kharagpur <span>2022 to 2023</span></li>
+        <li><strong>General Secretary, Students’ Welfare</strong>Patel Hall of Residence <span>2021 to 2022</span></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">
+  <p>The best way to reach me is <a href="https://www.linkedin.com/in/rakshithbtgowda">on LinkedIn</a>.</p>
+</div></footer>
+
+<script>
+const W='#fff',M='#F2B632',D='#0F4A42';
+const svg=s=>`<svg viewBox="0 0 480 280" fill="none" stroke="${W}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">${s}</svg>`;
+function water(){
+  const p=[[60,70],[150,40],[240,85],[335,45],[425,80],[100,155],[195,165],[290,150],[385,165]];
+  const e=[[0,1],[1,2],[2,3],[3,4],[0,5],[5,6],[2,6],[2,7],[7,8],[4,8]];
+  let s=e.map(([a,b])=>`<path stroke-dasharray="2 9" d="M${p[a]}L${p[b]}"/>`).join('');
+  p.forEach(([x,y],i)=>{const t=i*1.3,q=t+1.82;
+    [t,q].forEach(a=>{const u=x+21*Math.cos(a),v=y+21*Math.sin(a);s+=`<path d="M${x} ${y}L${u} ${v}"/><circle cx="${u}" cy="${v}" r="6" fill="${W}" stroke="none"/>`});
+    s+=`<circle cx="${x}" cy="${y}" r="12" fill="${M}" stroke="none"/>`});
+  let g='';for(let x=20;x<460;x+=40)g+=`L${x+20} ${238}L${x+40} ${252}`;
+  return s+`<path d="M20 252${g}"/>`;
+}
+function particle(){
+  let s='';for(let i=0;i<18;i++){s+=`<path transform="rotate(${i*20} 240 140)" d="M290 140q11-15 22 0t22 0t22 ${i%2?5:-5}"/>`}
+  return s+`<circle cx="240" cy="140" r="50" fill="${M}" stroke="none"/>`;
+}
+function drop(){
+  let s='';for(let x=30;x<450;x+=30)s+=`<path fill="${D}" d="M${x} 250v-26h15v26"/>`;
+  return s+`<path d="M20 250H460"/><path fill="${M}" stroke="none" d="M135 224C85 150 150 62 240 62S395 150 345 224Z"/><path d="M182 122q18-28 48-33"/>`;
+}
+function coil(){
+  let d='M20 50H390';for(let i=0;i<4;i++){const y=50+i*45;d+=i%2?`a22.5 22.5 0 0 0 0 45H390`:`a22.5 22.5 0 0 1 0 45H90`}
+  return `<path stroke-width="20" d="${d}H460"/><path stroke="${D}" stroke-width="12" d="${d}H460"/><path stroke="${M}" stroke-width="7" stroke-dasharray="1 24" d="${d}H460"/>`;
+}
+function ac(){
+  let s='';[120,200,280,360].forEach(x=>s+=`<path stroke="${M}" stroke-width="5" d="M${x} 180c0 26-22 30-22 56"/>`);
+  return `<rect x="40" y="44" width="400" height="116" rx="12" fill="${D}"/><path d="M40 122H440M90 142H390"/><circle cx="410" cy="102" r="5" fill="${M}" stroke="none"/>`+s;
+}
+const stops=[
+ ['1 nm','Hydrogen bonds','At IISc I simulated water at a graphene surface and used graph theory to find connected networks of hydrogen bonds.',water],
+ ['10 nm','Polymer-grafted nanoparticles','My master’s thesis at IIT Kharagpur looked at how particles coated in polymer chains flow and deform.',particle],
+ ['1 mm','Droplets','At IIT Kanpur I modelled how a voltage changes the way a droplet spreads over smooth and patterned surfaces.',drop],
+ ['1 cm','Flow reactors','At Covvalent I developed lab-scale flow chemistry for Balz-Schiemann reactions.',coil],
+ ['1 m','Air conditioners','Product development for Native by Urban Company, from tooling and first part analysis to performance in the field.',ac]];
+const ruler=document.getElementById('ruler');
+function pick(i,focus){
+  const s=stops[i];
+  document.getElementById('view').innerHTML=svg(s[3]());
+  document.getElementById('ptitle').textContent=s[1];
+  document.getElementById('ptext').textContent=s[2];
+  [...ruler.children].forEach((b,j)=>{b.setAttribute('aria-selected',i===j);b.tabIndex=i===j?0:-1});
+  document.getElementById('panel').setAttribute('aria-labelledby','stop'+i);
+  if(focus)ruler.children[i].focus();
+}
+stops.forEach((s,i)=>{const b=document.createElement('button');
+  b.type='button';b.id='stop'+i;b.setAttribute('role','tab');b.setAttribute('aria-controls','panel');b.textContent=s[0];
+  b.onclick=()=>pick(i);
+  b.onkeydown=e=>{const n=stops.length;if(e.key==='ArrowRight')pick((i+1)%n,true);if(e.key==='ArrowLeft')pick((i+n-1)%n,true)};
+  ruler.append(b)});
+pick(4);
+</script>
+</body>
+</html>
